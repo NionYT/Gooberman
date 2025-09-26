@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cearltp80geke"]
+
+[ext_resource type="AudioStream" uid="uid://babo2jbabf7rf" path="res://kaleidoscope-jeff-kaale-main-version-27270-04-19.mp3" id="1_l7bcd"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_l7bcd")
+autoplay = true
